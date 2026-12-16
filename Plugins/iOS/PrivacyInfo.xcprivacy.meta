@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 283dbbe54b8ce44f1a1375af7ac0bca2
+guid: 555cb02c7b0be4433af02c4067010857
 PluginImporter:
   externalObjects: {}
   serializedVersion: 2
@@ -28,6 +28,11 @@ PluginImporter:
       enabled: 0
       settings:
         CPU: AnyCPU
+  - first:
+      VisionOS: VisionOS
+    second:
+      enabled: 1
+      settings: {}
   - first:
       iPhone: iOS
     second:
